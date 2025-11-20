@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exercice 7 - Saisie sécurisée</title>
+</head>
+<body>
+  <h1>Exercice 7 : Saisie Sécurisée</h1>
+  <p>Entrer un nombre entre 1 et 100.</p>
+  <button onclick="saisieSecurisee()">Tester</button>
+  <script>
+    function saisieSecurisee() {
+      try {
+        let valeur = Number(prompt("Entrez un nombre entre 1 et 100"));
+        if (isNaN(valeur)) {
+          throw "Ce n'est pas un nombre";
+        }
+        if (valeur < 1 || valeur > 100) {
+          throw "Nombre hors intervalle";
+        }
+        alert("Nombre valide : " + valeur);
+      } catch (erreur) {
+        alert("Erreur : " + erreur);
+      }
+    }
+  </script>
+</body>
+</html>

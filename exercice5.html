@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exercice 5 - Calcul des moyennes</title>
+</head>
+<body>
+  <h1>Exercice 5 : Calcul des Moyennes</h1>
+  <button onclick="calculerMoyenne()">Calculer la moyenne</button>
+  <script>
+    function calculerMoyenne() {
+      let notes = [];
+      for (let i = 0; i < 5; i++) {
+        let note = Number(prompt("Entrez la note " + (i + 1)));
+        if (note >= 0) {
+          notes.push(note);
+        } else {
+          alert("Note négative ignorée");
+        }
+      }
+      const moyenne = (tab) => {
+        let somme = 0;
+        for (let n of tab) {
+          somme += n;
+        }
+        return somme / tab.length;
+      };
+      alert("La moyenne est : " + moyenne(notes));
+    }
+  </script>
+</body>
+</html>

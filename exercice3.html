@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercice 3 - Table</title>
+</head>
+<body>
+
+  <h1>Atelier JavaScript – Solutions</h1>
+  <h2>Exercice 3 : Table de multiplication (pairs)</h2>
+  <button onclick="afficherTable()">Afficher table</button>
+
+  <script>
+    function afficherTable() {
+      let n = Number(prompt("Entrez un nombre :"));
+      console.clear();
+
+      for (let i = 1; i <= 10; i++) {
+        let resultat = n * i;
+
+        if (resultat % 2 !== 0) {
+          continue;
+        }
+        console.log(n + " x " + i + " = " + resultat);
+      }
+    }
+  </script>
+</body>
+</html>

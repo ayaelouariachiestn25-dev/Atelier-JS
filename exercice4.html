@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercice 4 - Tri</title>
+</head>
+<body>
+
+  <h1>Atelier JavaScript – Solutions</h1>
+  <h2>Exercice 4 : Tri des notes</h2>
+
+  <button onclick="trierNotes()">Trier les notes</button>
+  <script>
+    function trierNotes() {
+      let notes = [10, 15, 8, 18, 12];
+      console.clear();
+      for (let note of notes) {
+        if (note < 10) {
+          console.log("Note inférieure à 10 détectée :", note);
+          break;
+        }
+      }
+      notes.sort((a, b) => a - b);
+      console.log("Ordre croissant :", notes);
+      notes.reverse();
+      console.log("Ordre décroissant :", notes);
+    }
+  </script>
+</body>
+</html>

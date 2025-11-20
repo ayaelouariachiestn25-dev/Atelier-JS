@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercice 1 - Réduction</title>
+</head>
+<body>
+  <h1>Atelier JavaScript – Solutions</h1>
+  <h2>Exercice 1 : Calculateur de Réduction</h2>
+  <button onclick="calculerReduction()">Calculer réduction</button>
+  <script>
+    function calculerReduction() {
+      let montant = Number(prompt("Entrez le montant en DH :"));
+      let reduction = 0;
+      if (montant < 200) {
+        reduction = montant * 0.05;
+      } else if (montant < 500) {
+        reduction = montant * 0.10;
+      } else {
+        reduction = montant * 0.20;
+      }
+      let total = montant - reduction;
+      alert(
+        "Montant : " + montant + " DH\n" +
+        "Réduction : " + reduction + " DH\n" +
+        "Total à payer : " + total + " DH"
+      );
+    }
+  </script>
+</body>
+</html>

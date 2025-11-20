@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exercice 6 - Catalogue de produits</title>
+</head>
+<body>
+
+  <h1>Exercice 6 : Catalogue de Produits</h1>
+  <p>Gestion simple d'un stock de produits.</p>
+
+  <button onclick="afficherProduits()">Afficher les produits</button>
+  <button onclick="vendre()">Vendre un produit</button>
+
+  <script>
+    let produits = [
+      { nom: "PC", prix: 5000, quantite: 3 },
+      { nom: "Souris", prix: 150, quantite: 10 }
+    ];
+
+    function afficherProduits() {
+      for (let p of produits) {
+        console.log(p.nom + " - Prix: " + p.prix + " - Quantité: " + p.quantite);
+      }
+    }
+
+    function vendre() {
+      let nom = prompt("Nom du produit:");
+      let qte = Number(prompt("Quantité à vendre:"));
+
+      for (let p of produits) {
+        if (p.nom === nom) {
+          if (p.quantite >= qte) {
+            p.quantite -= qte;
+            alert("Vente effectuée");
+          } else {
+            alert("Stock insuffisant");
+          }
+        }
+      }
+    }
+  </script>
+
+</body>
+</html>

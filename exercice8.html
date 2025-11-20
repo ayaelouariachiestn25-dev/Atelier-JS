@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exercice 8 - JSON</title>
+</head>
+<body>
+  <h1>Exercice 8 : JSON</h1>
+  <button onclick="traiterJSON()">Tester JSON</button>
+  <script>
+    function traiterJSON() {
+      let nom = prompt("Entrez votre nom");
+      let age = Number(prompt("Entrez votre âge"));
+      let hobbies = prompt("Entrez vos hobbies");
+      let utilisateur = {
+        nom: nom,
+        age: age,
+        hobbies: hobbies
+      };
+      let jsonData = JSON.stringify(utilisateur);
+      console.log("JSON envoyé :", jsonData);
+      let jsonRecu = '{"nom":"Aya","age":20,"hobbies":"Sport"}';
+      let obj = JSON.parse(jsonRecu);
+      console.log("JSON reçu :", obj);
+      alert("Données JSON affichées dans la console");
+    }
+  </script>
+</body>
+</html>
